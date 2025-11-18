@@ -1,0 +1,65 @@
+/* ======================= */
+/* ESTILOS GENERALES MÓVIL */
+/* ======================= */
+body {
+    background-color: #f1ecec;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1, h2 {
+    margin-top: 20px;
+}
+
+p, .label {
+    margin: 5px 0;
+}
+
+/* DIVs de colores: vista móvil (default) */
+div.color-box {
+    display: block;
+    width: 90vw;
+    margin: 10px auto;
+    padding: 5px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+div.color-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+/* ======================= */
+/* MEDIA QUERY TABLETA >= 772px */
+/* ======================= */
+@media (min-width: 772px) {
+    div.color-box {
+        display: inline-block;
+        width: 45vw;
+        margin: 1vw;
+        vertical-align: top;
+    }
+
+    div.color-box img {
+        max-height: 30vh;
+        width: 100%;
+        object-fit: cover;
+    }
+}
+
+/* ======================= */
+/* MEDIA QUERY PANTALLA GRANDE >= 998px */
+/* ======================= */
+@media (min-width: 998px) {
+    div.color-box {
+        width: 30vw;
+        margin: 1vw;
+        vertical-align: top;
+    }
+}
